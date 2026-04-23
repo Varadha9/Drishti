@@ -1,0 +1,1402 @@
+[
+  {
+    "image": "flood_0000.png",
+    "query": "ఏ ప్రాంతాలు వరదలతో ప్రభావితమయ్యాయి?",
+    "label": "flood",
+    "severity": 0.848,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "drought_0001.png",
+    "query": "Is there drought stress here?",
+    "label": "drought",
+    "severity": 0.786,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "cyclone_0002.png",
+    "query": "ঘূর্ণিঝড়ের অবস্থান কোথায়?",
+    "label": "cyclone",
+    "severity": 0.637,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "fire_0003.png",
+    "query": "காட்டுத் தீ உள்ளதா?",
+    "label": "fire",
+    "severity": 0.804,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "normal_0004.png",
+    "query": "Crop health looks good.",
+    "label": "normal",
+    "severity": 0.013,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "flood_0005.png",
+    "query": "Which areas are flooded?",
+    "label": "flood",
+    "severity": 0.667,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "drought_0006.png",
+    "query": "क्या यहाँ सूखे का खतरा है?",
+    "label": "drought",
+    "severity": 0.69,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "cyclone_0007.png",
+    "query": "चक्रवात की स्थिति बताएं।",
+    "label": "cyclone",
+    "severity": 0.773,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "fire_0008.png",
+    "query": "Forest fire detection.",
+    "label": "fire",
+    "severity": 0.722,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "normal_0009.png",
+    "query": "सामान्य स्थिति है।",
+    "label": "normal",
+    "severity": 0.083,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "flood_0010.png",
+    "query": "ఏ ప్రాంతాలు వరదలతో ప్రభావితమయ్యాయి?",
+    "label": "flood",
+    "severity": 0.841,
+    "location": "Sundarbans, WB"
+  },
+  {
+    "image": "drought_0011.png",
+    "query": "क्या यहाँ सूखे का खतरा है?",
+    "label": "drought",
+    "severity": 0.837,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "cyclone_0012.png",
+    "query": "Cyclone wind patterns?",
+    "label": "cyclone",
+    "severity": 0.904,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "fire_0013.png",
+    "query": "आग के क्षेत्र दिखाएं।",
+    "label": "fire",
+    "severity": 0.687,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "normal_0014.png",
+    "query": "No disaster detected.",
+    "label": "normal",
+    "severity": 0.015,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "flood_0015.png",
+    "query": "बाढ़ प्रभावित क्षेत्र कौन से हैं?",
+    "label": "flood",
+    "severity": 0.835,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "drought_0016.png",
+    "query": "Show drought affected farmland.",
+    "label": "drought",
+    "severity": 0.547,
+    "location": "Sundarbans, WB"
+  },
+  {
+    "image": "cyclone_0017.png",
+    "query": "Cyclone wind patterns?",
+    "label": "cyclone",
+    "severity": 0.783,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "fire_0018.png",
+    "query": "காட்டுத் தீ உள்ளதா?",
+    "label": "fire",
+    "severity": 0.552,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "normal_0019.png",
+    "query": "No disaster detected.",
+    "label": "normal",
+    "severity": 0.023,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "flood_0020.png",
+    "query": "Which areas are flooded?",
+    "label": "flood",
+    "severity": 0.697,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "drought_0021.png",
+    "query": "Is there drought stress here?",
+    "label": "drought",
+    "severity": 0.715,
+    "location": "Sundarbans, WB"
+  },
+  {
+    "image": "cyclone_0022.png",
+    "query": "चक्रवात की स्थिति बताएं।",
+    "label": "cyclone",
+    "severity": 0.925,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "fire_0023.png",
+    "query": "Forest fire detection.",
+    "label": "fire",
+    "severity": 0.655,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "normal_0024.png",
+    "query": "No disaster detected.",
+    "label": "normal",
+    "severity": 0.068,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "flood_0025.png",
+    "query": "Flood affected zones?",
+    "label": "flood",
+    "severity": 0.59,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "drought_0026.png",
+    "query": "Show drought affected farmland.",
+    "label": "drought",
+    "severity": 0.754,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "cyclone_0027.png",
+    "query": "चक्रवात की स्थिति बताएं।",
+    "label": "cyclone",
+    "severity": 0.875,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "fire_0028.png",
+    "query": "காட்டுத் தீ உள்ளதா?",
+    "label": "fire",
+    "severity": 0.684,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "normal_0029.png",
+    "query": "Normal vegetation health.",
+    "label": "normal",
+    "severity": 0.014,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "flood_0030.png",
+    "query": "ఏ ప్రాంతాలు వరదలతో ప్రభావితమయ్యాయి?",
+    "label": "flood",
+    "severity": 0.801,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "drought_0031.png",
+    "query": "Is there drought stress here?",
+    "label": "drought",
+    "severity": 0.654,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "cyclone_0032.png",
+    "query": "ঘূর্ণিঝড়ের অবস্থান কোথায়?",
+    "label": "cyclone",
+    "severity": 0.848,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "fire_0033.png",
+    "query": "Forest fire detection.",
+    "label": "fire",
+    "severity": 0.724,
+    "location": "Sundarbans, WB"
+  },
+  {
+    "image": "normal_0034.png",
+    "query": "सामान्य स्थिति है।",
+    "label": "normal",
+    "severity": 0.003,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "flood_0035.png",
+    "query": "बाढ़ प्रभावित क्षेत्र कौन से हैं?",
+    "label": "flood",
+    "severity": 0.597,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "drought_0036.png",
+    "query": "Is there drought stress here?",
+    "label": "drought",
+    "severity": 0.784,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "cyclone_0037.png",
+    "query": "Cyclone wind patterns?",
+    "label": "cyclone",
+    "severity": 0.623,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "fire_0038.png",
+    "query": "आग के क्षेत्र दिखाएं।",
+    "label": "fire",
+    "severity": 0.617,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "normal_0039.png",
+    "query": "No disaster detected.",
+    "label": "normal",
+    "severity": 0.056,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "flood_0040.png",
+    "query": "बाढ़ प्रभावित क्षेत्र कौन से हैं?",
+    "label": "flood",
+    "severity": 0.799,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "drought_0041.png",
+    "query": "क्या यहाँ सूखे का खतरा है?",
+    "label": "drought",
+    "severity": 0.766,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "cyclone_0042.png",
+    "query": "Detect cyclone activity.",
+    "label": "cyclone",
+    "severity": 0.609,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "fire_0043.png",
+    "query": "காட்டுத் தீ உள்ளதா?",
+    "label": "fire",
+    "severity": 0.789,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "normal_0044.png",
+    "query": "Crop health looks good.",
+    "label": "normal",
+    "severity": 0.016,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "flood_0045.png",
+    "query": "बाढ़ प्रभावित क्षेत्र कौन से हैं?",
+    "label": "flood",
+    "severity": 0.569,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "drought_0046.png",
+    "query": "Is there drought stress here?",
+    "label": "drought",
+    "severity": 0.601,
+    "location": "Sundarbans, WB"
+  },
+  {
+    "image": "cyclone_0047.png",
+    "query": "ঘূর্ণিঝড়ের অবস্থান কোথায়?",
+    "label": "cyclone",
+    "severity": 0.718,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "fire_0048.png",
+    "query": "Forest fire detection.",
+    "label": "fire",
+    "severity": 0.645,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "normal_0049.png",
+    "query": "सामान्य स्थिति है।",
+    "label": "normal",
+    "severity": 0.012,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "flood_0050.png",
+    "query": "बाढ़ प्रभावित क्षेत्र कौन से हैं?",
+    "label": "flood",
+    "severity": 0.909,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "drought_0051.png",
+    "query": "Show drought affected farmland.",
+    "label": "drought",
+    "severity": 0.52,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "cyclone_0052.png",
+    "query": "चक्रवात की स्थिति बताएं।",
+    "label": "cyclone",
+    "severity": 0.904,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "fire_0053.png",
+    "query": "காட்டுத் தீ உள்ளதா?",
+    "label": "fire",
+    "severity": 0.68,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "normal_0054.png",
+    "query": "सामान्य स्थिति है।",
+    "label": "normal",
+    "severity": 0.01,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "flood_0055.png",
+    "query": "ఏ ప్రాంతాలు వరదలతో ప్రభావితమయ్యాయి?",
+    "label": "flood",
+    "severity": 0.705,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "drought_0056.png",
+    "query": "Show drought affected farmland.",
+    "label": "drought",
+    "severity": 0.538,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "cyclone_0057.png",
+    "query": "चक्रवात की स्थिति बताएं।",
+    "label": "cyclone",
+    "severity": 0.669,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "fire_0058.png",
+    "query": "आग के क्षेत्र दिखाएं।",
+    "label": "fire",
+    "severity": 0.803,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "normal_0059.png",
+    "query": "सामान्य स्थिति है।",
+    "label": "normal",
+    "severity": 0.043,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "flood_0060.png",
+    "query": "Which areas are flooded?",
+    "label": "flood",
+    "severity": 0.763,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "drought_0061.png",
+    "query": "Show drought affected farmland.",
+    "label": "drought",
+    "severity": 0.438,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "cyclone_0062.png",
+    "query": "Detect cyclone activity.",
+    "label": "cyclone",
+    "severity": 0.616,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "fire_0063.png",
+    "query": "காட்டுத் தீ உள்ளதா?",
+    "label": "fire",
+    "severity": 0.632,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "normal_0064.png",
+    "query": "Normal vegetation health.",
+    "label": "normal",
+    "severity": 0.01,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "flood_0065.png",
+    "query": "बाढ़ प्रभावित क्षेत्र कौन से हैं?",
+    "label": "flood",
+    "severity": 0.577,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "drought_0066.png",
+    "query": "क्या यहाँ सूखे का खतरा है?",
+    "label": "drought",
+    "severity": 0.661,
+    "location": "Sundarbans, WB"
+  },
+  {
+    "image": "cyclone_0067.png",
+    "query": "चक्रवात की स्थिति बताएं।",
+    "label": "cyclone",
+    "severity": 0.83,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "fire_0068.png",
+    "query": "आग के क्षेत्र दिखाएं।",
+    "label": "fire",
+    "severity": 0.883,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "normal_0069.png",
+    "query": "Normal vegetation health.",
+    "label": "normal",
+    "severity": 0.078,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "flood_0070.png",
+    "query": "ఏ ప్రాంతాలు వరదలతో ప్రభావితమయ్యాయి?",
+    "label": "flood",
+    "severity": 0.719,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "drought_0071.png",
+    "query": "Is there drought stress here?",
+    "label": "drought",
+    "severity": 0.822,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "cyclone_0072.png",
+    "query": "Cyclone wind patterns?",
+    "label": "cyclone",
+    "severity": 0.785,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "fire_0073.png",
+    "query": "காட்டுத் தீ உள்ளதா?",
+    "label": "fire",
+    "severity": 0.633,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "normal_0074.png",
+    "query": "सामान्य स्थिति है।",
+    "label": "normal",
+    "severity": 0.044,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "flood_0075.png",
+    "query": "Which areas are flooded?",
+    "label": "flood",
+    "severity": 0.872,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "drought_0076.png",
+    "query": "क्या यहाँ सूखे का खतरा है?",
+    "label": "drought",
+    "severity": 0.463,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "cyclone_0077.png",
+    "query": "ঘূর্ণিঝড়ের অবস্থান কোথায়?",
+    "label": "cyclone",
+    "severity": 0.642,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "fire_0078.png",
+    "query": "Fire hotspots detected?",
+    "label": "fire",
+    "severity": 0.612,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "normal_0079.png",
+    "query": "Crop health looks good.",
+    "label": "normal",
+    "severity": 0.073,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "flood_0080.png",
+    "query": "ఏ ప్రాంతాలు వరదలతో ప్రభావితమయ్యాయి?",
+    "label": "flood",
+    "severity": 0.548,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "drought_0081.png",
+    "query": "Is there drought stress here?",
+    "label": "drought",
+    "severity": 0.504,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "cyclone_0082.png",
+    "query": "ঘূর্ণিঝড়ের অবস্থান কোথায়?",
+    "label": "cyclone",
+    "severity": 0.816,
+    "location": "Sundarbans, WB"
+  },
+  {
+    "image": "fire_0083.png",
+    "query": "आग के क्षेत्र दिखाएं।",
+    "label": "fire",
+    "severity": 0.832,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "normal_0084.png",
+    "query": "Normal vegetation health.",
+    "label": "normal",
+    "severity": 0.032,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "flood_0085.png",
+    "query": "ఏ ప్రాంతాలు వరదలతో ప్రభావితమయ్యాయి?",
+    "label": "flood",
+    "severity": 0.631,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "drought_0086.png",
+    "query": "Show drought affected farmland.",
+    "label": "drought",
+    "severity": 0.515,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "cyclone_0087.png",
+    "query": "ঘূর্ণিঝড়ের অবস্থান কোথায়?",
+    "label": "cyclone",
+    "severity": 0.664,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "fire_0088.png",
+    "query": "Forest fire detection.",
+    "label": "fire",
+    "severity": 0.674,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "normal_0089.png",
+    "query": "Normal vegetation health.",
+    "label": "normal",
+    "severity": 0.089,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "flood_0090.png",
+    "query": "Which areas are flooded?",
+    "label": "flood",
+    "severity": 0.901,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "drought_0091.png",
+    "query": "क्या यहाँ सूखे का खतरा है?",
+    "label": "drought",
+    "severity": 0.633,
+    "location": "Sundarbans, WB"
+  },
+  {
+    "image": "cyclone_0092.png",
+    "query": "चक्रवात की स्थिति बताएं।",
+    "label": "cyclone",
+    "severity": 0.901,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "fire_0093.png",
+    "query": "Forest fire detection.",
+    "label": "fire",
+    "severity": 0.649,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "normal_0094.png",
+    "query": "सामान्य स्थिति है।",
+    "label": "normal",
+    "severity": 0.075,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "flood_0095.png",
+    "query": "Flood affected zones?",
+    "label": "flood",
+    "severity": 0.922,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "drought_0096.png",
+    "query": "Is there drought stress here?",
+    "label": "drought",
+    "severity": 0.455,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "cyclone_0097.png",
+    "query": "ঘূর্ণিঝড়ের অবস্থান কোথায়?",
+    "label": "cyclone",
+    "severity": 0.66,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "fire_0098.png",
+    "query": "காட்டுத் தீ உள்ளதா?",
+    "label": "fire",
+    "severity": 0.74,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "normal_0099.png",
+    "query": "सामान्य स्थिति है।",
+    "label": "normal",
+    "severity": 0.02,
+    "location": "Sundarbans, WB"
+  },
+  {
+    "image": "flood_0100.png",
+    "query": "बाढ़ प्रभावित क्षेत्र कौन से हैं?",
+    "label": "flood",
+    "severity": 0.85,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "drought_0101.png",
+    "query": "क्या यहाँ सूखे का खतरा है?",
+    "label": "drought",
+    "severity": 0.625,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "cyclone_0102.png",
+    "query": "Detect cyclone activity.",
+    "label": "cyclone",
+    "severity": 0.605,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "fire_0103.png",
+    "query": "Fire hotspots detected?",
+    "label": "fire",
+    "severity": 0.553,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "normal_0104.png",
+    "query": "सामान्य स्थिति है।",
+    "label": "normal",
+    "severity": 0.012,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "flood_0105.png",
+    "query": "Flood affected zones?",
+    "label": "flood",
+    "severity": 0.812,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "drought_0106.png",
+    "query": "Show drought affected farmland.",
+    "label": "drought",
+    "severity": 0.49,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "cyclone_0107.png",
+    "query": "Detect cyclone activity.",
+    "label": "cyclone",
+    "severity": 0.879,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "fire_0108.png",
+    "query": "आग के क्षेत्र दिखाएं।",
+    "label": "fire",
+    "severity": 0.552,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "normal_0109.png",
+    "query": "Normal vegetation health.",
+    "label": "normal",
+    "severity": 0.093,
+    "location": "Sundarbans, WB"
+  },
+  {
+    "image": "flood_0110.png",
+    "query": "Which areas are flooded?",
+    "label": "flood",
+    "severity": 0.635,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "drought_0111.png",
+    "query": "क्या यहाँ सूखे का खतरा है?",
+    "label": "drought",
+    "severity": 0.698,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "cyclone_0112.png",
+    "query": "Cyclone wind patterns?",
+    "label": "cyclone",
+    "severity": 0.712,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "fire_0113.png",
+    "query": "காட்டுத் தீ உள்ளதா?",
+    "label": "fire",
+    "severity": 0.51,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "normal_0114.png",
+    "query": "Crop health looks good.",
+    "label": "normal",
+    "severity": 0.063,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "flood_0115.png",
+    "query": "ఏ ప్రాంతాలు వరదలతో ప్రభావితమయ్యాయి?",
+    "label": "flood",
+    "severity": 0.563,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "drought_0116.png",
+    "query": "Is there drought stress here?",
+    "label": "drought",
+    "severity": 0.835,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "cyclone_0117.png",
+    "query": "ঘূর্ণিঝড়ের অবস্থান কোথায়?",
+    "label": "cyclone",
+    "severity": 0.964,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "fire_0118.png",
+    "query": "காட்டுத் தீ உள்ளதா?",
+    "label": "fire",
+    "severity": 0.687,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "normal_0119.png",
+    "query": "No disaster detected.",
+    "label": "normal",
+    "severity": 0.002,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "flood_0120.png",
+    "query": "बाढ़ प्रभावित क्षेत्र कौन से हैं?",
+    "label": "flood",
+    "severity": 0.873,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "drought_0121.png",
+    "query": "क्या यहाँ सूखे का खतरा है?",
+    "label": "drought",
+    "severity": 0.505,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "cyclone_0122.png",
+    "query": "Cyclone wind patterns?",
+    "label": "cyclone",
+    "severity": 0.836,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "fire_0123.png",
+    "query": "आग के क्षेत्र दिखाएं।",
+    "label": "fire",
+    "severity": 0.741,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "normal_0124.png",
+    "query": "Crop health looks good.",
+    "label": "normal",
+    "severity": 0.037,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "flood_0125.png",
+    "query": "Flood affected zones?",
+    "label": "flood",
+    "severity": 0.793,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "drought_0126.png",
+    "query": "இங்கு வறட்சி உள்ளதா?",
+    "label": "drought",
+    "severity": 0.604,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "cyclone_0127.png",
+    "query": "Cyclone wind patterns?",
+    "label": "cyclone",
+    "severity": 0.692,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "fire_0128.png",
+    "query": "Forest fire detection.",
+    "label": "fire",
+    "severity": 0.827,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "normal_0129.png",
+    "query": "सामान्य स्थिति है।",
+    "label": "normal",
+    "severity": 0.007,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "flood_0130.png",
+    "query": "Which areas are flooded?",
+    "label": "flood",
+    "severity": 0.566,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "drought_0131.png",
+    "query": "Show drought affected farmland.",
+    "label": "drought",
+    "severity": 0.54,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "cyclone_0132.png",
+    "query": "ঘূর্ণিঝড়ের অবস্থান কোথায়?",
+    "label": "cyclone",
+    "severity": 0.959,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "fire_0133.png",
+    "query": "காட்டுத் தீ உள்ளதா?",
+    "label": "fire",
+    "severity": 0.614,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "normal_0134.png",
+    "query": "No disaster detected.",
+    "label": "normal",
+    "severity": 0.012,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "flood_0135.png",
+    "query": "Which areas are flooded?",
+    "label": "flood",
+    "severity": 0.525,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "drought_0136.png",
+    "query": "क्या यहाँ सूखे का खतरा है?",
+    "label": "drought",
+    "severity": 0.424,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "cyclone_0137.png",
+    "query": "Cyclone wind patterns?",
+    "label": "cyclone",
+    "severity": 0.865,
+    "location": "Sundarbans, WB"
+  },
+  {
+    "image": "fire_0138.png",
+    "query": "Forest fire detection.",
+    "label": "fire",
+    "severity": 0.627,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "normal_0139.png",
+    "query": "Crop health looks good.",
+    "label": "normal",
+    "severity": 0.088,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "flood_0140.png",
+    "query": "बाढ़ प्रभावित क्षेत्र कौन से हैं?",
+    "label": "flood",
+    "severity": 0.52,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "drought_0141.png",
+    "query": "Is there drought stress here?",
+    "label": "drought",
+    "severity": 0.507,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "cyclone_0142.png",
+    "query": "Cyclone wind patterns?",
+    "label": "cyclone",
+    "severity": 0.823,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "fire_0143.png",
+    "query": "Fire hotspots detected?",
+    "label": "fire",
+    "severity": 0.52,
+    "location": "Sundarbans, WB"
+  },
+  {
+    "image": "normal_0144.png",
+    "query": "Crop health looks good.",
+    "label": "normal",
+    "severity": 0.052,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "flood_0145.png",
+    "query": "Which areas are flooded?",
+    "label": "flood",
+    "severity": 0.875,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "drought_0146.png",
+    "query": "இங்கு வறட்சி உள்ளதா?",
+    "label": "drought",
+    "severity": 0.816,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "cyclone_0147.png",
+    "query": "Cyclone wind patterns?",
+    "label": "cyclone",
+    "severity": 0.929,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "fire_0148.png",
+    "query": "आग के क्षेत्र दिखाएं।",
+    "label": "fire",
+    "severity": 0.892,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "normal_0149.png",
+    "query": "No disaster detected.",
+    "label": "normal",
+    "severity": 0.078,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "flood_0150.png",
+    "query": "ఏ ప్రాంతాలు వరదలతో ప్రభావితమయ్యాయి?",
+    "label": "flood",
+    "severity": 0.851,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "drought_0151.png",
+    "query": "क्या यहाँ सूखे का खतरा है?",
+    "label": "drought",
+    "severity": 0.641,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "cyclone_0152.png",
+    "query": "Cyclone wind patterns?",
+    "label": "cyclone",
+    "severity": 0.934,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "fire_0153.png",
+    "query": "காட்டுத் தீ உள்ளதா?",
+    "label": "fire",
+    "severity": 0.654,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "normal_0154.png",
+    "query": "Normal vegetation health.",
+    "label": "normal",
+    "severity": 0.027,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "flood_0155.png",
+    "query": "Which areas are flooded?",
+    "label": "flood",
+    "severity": 0.715,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "drought_0156.png",
+    "query": "क्या यहाँ सूखे का खतरा है?",
+    "label": "drought",
+    "severity": 0.505,
+    "location": "Sundarbans, WB"
+  },
+  {
+    "image": "cyclone_0157.png",
+    "query": "ঘূর্ণিঝড়ের অবস্থান কোথায়?",
+    "label": "cyclone",
+    "severity": 0.743,
+    "location": "Sundarbans, WB"
+  },
+  {
+    "image": "fire_0158.png",
+    "query": "Fire hotspots detected?",
+    "label": "fire",
+    "severity": 0.652,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "normal_0159.png",
+    "query": "Crop health looks good.",
+    "label": "normal",
+    "severity": 0.03,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "flood_0160.png",
+    "query": "Flood affected zones?",
+    "label": "flood",
+    "severity": 0.912,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "drought_0161.png",
+    "query": "क्या यहाँ सूखे का खतरा है?",
+    "label": "drought",
+    "severity": 0.548,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "cyclone_0162.png",
+    "query": "चक्रवात की स्थिति बताएं।",
+    "label": "cyclone",
+    "severity": 0.931,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "fire_0163.png",
+    "query": "காட்டுத் தீ உள்ளதா?",
+    "label": "fire",
+    "severity": 0.822,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "normal_0164.png",
+    "query": "Normal vegetation health.",
+    "label": "normal",
+    "severity": 0.063,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "flood_0165.png",
+    "query": "Which areas are flooded?",
+    "label": "flood",
+    "severity": 0.831,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "drought_0166.png",
+    "query": "இங்கு வறட்சி உள்ளதா?",
+    "label": "drought",
+    "severity": 0.713,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "cyclone_0167.png",
+    "query": "Cyclone wind patterns?",
+    "label": "cyclone",
+    "severity": 0.652,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "fire_0168.png",
+    "query": "காட்டுத் தீ உள்ளதா?",
+    "label": "fire",
+    "severity": 0.538,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "normal_0169.png",
+    "query": "No disaster detected.",
+    "label": "normal",
+    "severity": 0.008,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "flood_0170.png",
+    "query": "Flood affected zones?",
+    "label": "flood",
+    "severity": 0.562,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "drought_0171.png",
+    "query": "क्या यहाँ सूखे का खतरा है?",
+    "label": "drought",
+    "severity": 0.76,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "cyclone_0172.png",
+    "query": "Cyclone wind patterns?",
+    "label": "cyclone",
+    "severity": 0.905,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "fire_0173.png",
+    "query": "Fire hotspots detected?",
+    "label": "fire",
+    "severity": 0.878,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "normal_0174.png",
+    "query": "Normal vegetation health.",
+    "label": "normal",
+    "severity": 0.059,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "flood_0175.png",
+    "query": "Which areas are flooded?",
+    "label": "flood",
+    "severity": 0.777,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "drought_0176.png",
+    "query": "Is there drought stress here?",
+    "label": "drought",
+    "severity": 0.654,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "cyclone_0177.png",
+    "query": "ঘূর্ণিঝড়ের অবস্থান কোথায়?",
+    "label": "cyclone",
+    "severity": 0.782,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "fire_0178.png",
+    "query": "Forest fire detection.",
+    "label": "fire",
+    "severity": 0.806,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "normal_0179.png",
+    "query": "Normal vegetation health.",
+    "label": "normal",
+    "severity": 0.049,
+    "location": "Coromandel Coast, TN"
+  },
+  {
+    "image": "flood_0180.png",
+    "query": "Flood affected zones?",
+    "label": "flood",
+    "severity": 0.919,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "drought_0181.png",
+    "query": "இங்கு வறட்சி உள்ளதா?",
+    "label": "drought",
+    "severity": 0.453,
+    "location": "Puri, Odisha"
+  },
+  {
+    "image": "cyclone_0182.png",
+    "query": "ঘূর্ণিঝড়ের অবস্থান কোথায়?",
+    "label": "cyclone",
+    "severity": 0.857,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "fire_0183.png",
+    "query": "Fire hotspots detected?",
+    "label": "fire",
+    "severity": 0.81,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "normal_0184.png",
+    "query": "No disaster detected.",
+    "label": "normal",
+    "severity": 0.033,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "flood_0185.png",
+    "query": "ఏ ప్రాంతాలు వరదలతో ప్రభావితమయ్యాయి?",
+    "label": "flood",
+    "severity": 0.843,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "drought_0186.png",
+    "query": "இங்கு வறட்சி உள்ளதா?",
+    "label": "drought",
+    "severity": 0.564,
+    "location": "Sundarbans, WB"
+  },
+  {
+    "image": "cyclone_0187.png",
+    "query": "Cyclone wind patterns?",
+    "label": "cyclone",
+    "severity": 0.661,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "fire_0188.png",
+    "query": "காட்டுத் தீ உள்ளதா?",
+    "label": "fire",
+    "severity": 0.874,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "normal_0189.png",
+    "query": "Normal vegetation health.",
+    "label": "normal",
+    "severity": 0.038,
+    "location": "Bundelkhand, UP"
+  },
+  {
+    "image": "flood_0190.png",
+    "query": "Flood affected zones?",
+    "label": "flood",
+    "severity": 0.749,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "drought_0191.png",
+    "query": "இங்கு வறட்சி உள்ளதா?",
+    "label": "drought",
+    "severity": 0.751,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "cyclone_0192.png",
+    "query": "ঘূর্ণিঝড়ের অবস্থান কোথায়?",
+    "label": "cyclone",
+    "severity": 0.747,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "fire_0193.png",
+    "query": "Forest fire detection.",
+    "label": "fire",
+    "severity": 0.787,
+    "location": "Konkan, Maharashtra"
+  },
+  {
+    "image": "normal_0194.png",
+    "query": "सामान्य स्थिति है।",
+    "label": "normal",
+    "severity": 0.012,
+    "location": "Chilika, Odisha"
+  },
+  {
+    "image": "flood_0195.png",
+    "query": "Which areas are flooded?",
+    "label": "flood",
+    "severity": 0.787,
+    "location": "Brahmapur, Odisha"
+  },
+  {
+    "image": "drought_0196.png",
+    "query": "Is there drought stress here?",
+    "label": "drought",
+    "severity": 0.665,
+    "location": "Brahmaputra Valley, Assam"
+  },
+  {
+    "image": "cyclone_0197.png",
+    "query": "Detect cyclone activity.",
+    "label": "cyclone",
+    "severity": 0.605,
+    "location": "Kutch, Gujarat"
+  },
+  {
+    "image": "fire_0198.png",
+    "query": "आग के क्षेत्र दिखाएं।",
+    "label": "fire",
+    "severity": 0.83,
+    "location": "Vidarbha, Maharashtra"
+  },
+  {
+    "image": "normal_0199.png",
+    "query": "सामान्य स्थिति है।",
+    "label": "normal",
+    "severity": 0.046,
+    "location": "Kutch, Gujarat"
+  }
+]

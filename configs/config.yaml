@@ -1,0 +1,37 @@
+project:
+  name: Drishti
+  version: "0.1.0"
+  description: "Bharat Multimodal EO AI for Disaster Management"
+
+models:
+  vision_encoder: "ViT-B/32"          # CLIP vision backbone
+  language_model: "google/muril-base-cased"  # MuRIL: public multilingual Indian language model
+  fusion_dim: 512
+  device: "cuda"                       # or "cpu"
+
+data:
+  tile_size: 256                       # pixels per EO tile
+  overlap: 32
+  supported_bands:
+    optical: ["B2", "B3", "B4", "B8"]  # Sentinel-2 RGB + NIR
+    sar: ["VV", "VH"]                  # Sentinel-1
+  cloud_mask_threshold: 0.2
+
+languages:
+  supported: ["en", "hi", "mr", "ta", "te", "bn", "gu", "kn", "ml", "or"]
+  default: "en"
+
+alerts:
+  flood_ndwi_threshold: 0.3
+  drought_ndvi_threshold: 0.2
+  urban_change_threshold: 0.15
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  max_image_size_mb: 50
+
+dashboard:
+  port: 8501
+  map_center: [20.5937, 78.9629]       # India center
+  default_zoom: 5
